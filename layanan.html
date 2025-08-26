@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV Glassindo CNC</title>
+  <link rel="icon" type="image/png" href="images/logogls.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom scrollbars for better UI */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background-color: #fbbf24; /* amber-400 */
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    /* For focus outline improvement */
+    :focus-visible {
+      outline: 3px solid #fbbf24;
+      outline-offset: 2px;
+    }
+    /* Header nav highlight */
+    nav a:hover,
+    nav a:focus {
+      color: #fbbf24;
+    }
+    /* Button inline icon alignment */
+    button svg {
+      transition: transform 0.3s ease;
+    }
+    button:hover svg,
+    button:focus svg {
+      transform: translateX(6px);
+    }
+  </style>
+</head>
+
+<!-- Floating WhatsApp Button with Always-visible Tooltip -->
+<div class="fixed bottom-6 right-6 z-50 flex items-center space-x-2">
+  <!-- Tooltip Always Visible -->
+  <div class="bg-black text-white text-xs font-medium rounded-md px-3 py-1 shadow-lg whitespace-nowrap">
+    Konsultasi Gratis Sekarang
+  </div>
+
+ <!-- WhatsApp Button -->
+<a href="https://wa.me/628988665198" 
+   target="_blank" 
+   aria-label="Chat via WhatsApp"
+   class="bg-green-500 hover:bg-green-600 text-white rounded-full p-4 shadow-lg transition transform hover:scale-110 flex items-center justify-center">
+  <!-- WhatsApp Official Icon -->
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="w-6 h-6 fill-current">
+    <path d="M16.001 3.2c-7.083 0-12.8 5.716-12.8 12.8 0 2.257.59 4.437 1.713 6.378L3.2 28.8l6.641-1.687a12.752 12.752 0 0 0 6.16 1.575h.001c7.083 0 12.8-5.716 12.8-12.8s-5.717-12.688-12.801-12.688zm0 23.285h-.001a10.48 10.48 0 0 1-5.34-1.467l-.382-.227-3.944.999 1.05-3.815-.249-.392a10.514 10.514 0 0 1-1.634-5.628c0-5.787 4.71-10.497 10.5-10.497 2.805 0 5.438 1.092 7.414 3.073a10.451 10.451 0 0 1 3.086 7.423c0 5.787-4.71 10.528-10.5 10.528zm5.748-7.865c-.314-.157-1.857-.915-2.145-1.019-.287-.106-.497-.157-.707.157-.21.315-.808 1.019-.99 1.229-.181.209-.363.236-.678.079-.314-.158-1.327-.488-2.526-1.559-.933-.826-1.563-1.846-1.744-2.161-.181-.314-.019-.483.137-.64.141-.14.315-.366.472-.548.157-.183.21-.315.315-.525.105-.21.053-.393-.027-.55-.079-.158-.707-1.693-.97-2.32-.255-.58-.515-.5-.707-.51l-.602-.012c-.21 0-.55.079-.839.394-.289.315-1.101 1.073-1.101 2.62 0 1.546 1.128 3.039 1.286 3.248.157.209 2.22 3.527 5.378 4.813.752.324 1.34.518 1.8.662.756.24 1.443.207 1.987.126.606-.091 1.857-.759 2.12-1.492.262-.733.262-1.343.183-1.492-.078-.147-.289-.236-.604-.393z"/>
+  </svg>
+</a>
+
+</div>
+
+
+
+<body class="font-sans bg-white text-gray-900 leading-relaxed">
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-black bg-opacity-60 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-16">
+      <a href="#" class="flex items-center gap-3">
+       <div class="w-9 h-9 rounded-sm flex items-center justify-center border border-yellow-500 bg-white overflow-hidden">
+          <img src="images/logogls.png" alt="Logo CV Glassindo CNC" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <div class="text-yellow-400 font-bold leading-none text-sm">CV Glassindo CNC</div>
+          <div class="text-yellow-300 text-xs italic -mt-0.5">Lasser cutting</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex gap-8 text-yellow-300 font-semibold text-sm tracking-wide" aria-label="Primary">
+        <a href="index.html" class="hover:text-yellow-400 focus:text-yellow-400 focus:outline-none transition">home</a>
+        <a href="layanan.html" class="hover:text-yellow-400 focus:text-yellow-400 focus:outline-none transition">Layanan</a>
+        <a href="galeri.html" class="hover:text-yellow-400 focus:text-yellow-400 focus:outline-none transition">Galeri Portfolio</a>
+        <a href="kontak" class="hover:text-yellow-400 focus:text-yellow-400 focus:outline-none transition">Kontak</a>
+      </nav>
+      <div class="hidden md:flex gap-4">
+        <a href="https://wa.me/6281380200900" target="_blank" 
+   class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 focus:ring-2 focus:ring-green-400 focus:outline-none rounded-full px-4 py-1 text-white font-semibold text-xs shadow-md transition">
+  <!-- Icon WhatsApp -->
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="h-4 w-4 fill-current">
+    <path d="M16 .8C7.6.8.8 7.6.8 16c0 3 .8 5.9 2.5 8.3L.8 31.2l7.2-2.3c2.3 1.2 4.9 1.8 7.6 1.8 8.4 0 15.2-6.8 15.2-15.2S24.4.8 16 .8zm0 27.6c-2.4 0-4.7-.6-6.8-1.7l-.5-.3-4.3 1.4 1.4-4.2-.3-.5c-1.6-2.1-2.5-4.6-2.5-7.3C3 9 9 3 16 3s13 6 13 13-6 12.9-13 12.9zm7.5-9.7c-.4-.2-2.2-1.1-2.5-1.3s-.6-.2-.9.2-1.1 1.3-1.4 1.6-.5.3-.9.1c-.4-.2-1.6-.6-3-2-1.1-1-1.8-2.3-2-2.6s0-.6.2-.8c.2-.2.4-.5.6-.7.2-.2.3-.4.5-.7.2-.2.1-.4 0-.6-.1-.2-.9-2.2-1.3-3s-.7-.7-1-.7h-.8c-.3 0-.6.1-.9.4s-1.2 1.1-1.2 2.6 1.2 3 1.3 3.2c.2.2 2.3 3.6 5.6 5.1.8.3 1.5.6 2 .7.8.2 1.6.2 2.2.1.7-.1 2.2-.9 2.5-1.7s.3-1.5.2-1.7c0-.2-.4-.3-.8-.5z"/>
+  </svg>
+  WhatsApp
+</a>
+
+        <a href="tel:+02164317378" class="inline-flex items-center gap-2 bg-yellow-600 hover:bg-yellow-700 focus:bg-yellow-700 focus:outline-none rounded-full px-4 py-1 text-white font-semibold text-xs shadow-md transition">
+          089-8665-198
+        </a>
+      </div>
+      <button aria-label="Open menu" id="mobile-menu-button" class="md:hidden text-yellow-300 hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <nav id="mobile-menu" class="hidden md:hidden bg-black bg-opacity-90 text-yellow-300 font-semibold text-base px-6 pb-4 space-y-4" aria-label="Mobile Primary">
+      <a href="index.html" class="hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">Home</a>
+      <a href="layanan.html" class="block hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">Layanan</a>
+      <a href="galeri.html" class="block hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">Galeri Portfolio</a>
+      <a href="kontak" class="block hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">Kontak</a>
+      <a href="tel:+628988665198" class="block hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">+62 898-806-65198</a>
+     
+    </nav>
+  </header>
+
+ <section 
+    class="relative h-[400px] md:h-[600px] flex items-center justify-center text-white font-bold text-4xl md:text-6xl tracking-wider"
+    style="background-image: url('images/layanan.jpg'); background-size: cover; background-position: center;">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <h1 class="relative z-10" id="tentang-kami">Layanan</h1>
+  </section>
+
+<!-- Cara Kami Melayani Anda (How We Serve) -->
+<section id="how-we-serve" class="bg-gray-50 py-16">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-6">Cara Kami Melayani Anda</h2>
+    <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+      Kami memberikan layanan terbaik dengan mengutamakan kualitas, kecepatan, dan kepuasan pelanggan. 
+    </p>
+
+   
+
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="max-w-7xl mx-auto px-6 py-16">
+  <div class="space-y-16">
+    <!-- Jasa Laser Cutting -->
+    <article class="md:flex md:items-center md:space-x-12">
+      <div class="md:flex-1 mb-8 md:mb-0 relative rounded shadow-lg bg-yellow-400">
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0eddd606-73bb-45b0-b7cb-8ece60348d46.png"
+          alt="Close-up of laser cutting machine operating on sheet metal with sparks flying, bright yellow background frame"
+          class="w-full h-full object-cover rounded"
+          onerror="this.style.display='none'"
+        />
+      </div>
+      <div class="md:flex-1 text-gray-900">
+        <h3 class="text-2xl font-bold mb-3">Jasa Laser Cutting</h3>
+        <p class="mb-3">
+          Our high-precision laser cutting services allow you to achieve perfect cuts on a wide range of metal and non-metal materials.
+        </p>
+        <a href="#" class="text-yellow-600 font-semibold hover:underline">Read More &rarr;</a>
+      </div>
+    </article>
+
+    <!-- Jasa CNC Router -->
+    <article class="md:flex md:items-center md:space-x-12 md:flex-row-reverse">
+      <div class="md:flex-1 mb-8 md:mb-0 relative rounded shadow-lg bg-yellow-400">
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/657aacc3-dfb4-4525-b2bd-cd8fa3a231e5.png"
+          alt="CNC router in workshop carving wood with yellow frame background on the left side"
+          class="w-full h-full object-cover rounded"
+          onerror="this.style.display='none'"
+        />
+      </div>
+      <div class="md:flex-1 text-gray-900">
+        <h3 class="text-2xl font-bold mb-3">Jasa CNC Router</h3>
+        <p class="mb-3">
+          Perfect for intricate designs and detailed engravings on wood, plastic, and composites using advanced CNC technology.
+        </p>
+        <a href="#" class="text-yellow-600 font-semibold hover:underline">Read More &rarr;</a>
+      </div>
+    </article>
+
+    <!-- Graffir / Laser Engraving -->
+    <article class="md:flex md:items-center md:space-x-12">
+      <div class="md:flex-1 mb-8 md:mb-0 relative rounded shadow-lg bg-yellow-400">
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/38e6038a-aecc-4cb5-b1bc-5b02aa8f551d.png"
+          alt="Closeup view of laser engraving marking detailed artwork on metal surface with warm yellow frame background"
+          class="w-full h-full object-cover rounded"
+          onerror="this.style.display='none'"
+        />
+      </div>
+      <div class="md:flex-1 text-gray-900">
+        <h3 class="text-2xl font-bold mb-3">Graffir / Laser Engraving</h3>
+        <p class="mb-3">
+          Specialized engraving techniques for permanent branding, logos, and delicate decorative patterns.
+        </p>
+        <a href="#" class="text-yellow-600 font-semibold hover:underline">Read More &rarr;</a>
+      </div>
+    </article>
+
+   
+  
+    <!-- Signage & Neon Sign -->
+    <article class="md:flex md:items-center md:space-x-12 md:flex-row-reverse">
+      <div class="md:flex-1 mb-8 md:mb-0 relative rounded shadow-lg bg-yellow-400">
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/37f09039-b41b-4a03-83ee-6ebf75920e4f.png"
+          alt="Bright colorful neon signage glowing with vibrant colors on urban wall with yellow frame background"
+          class="w-full h-full object-cover rounded"
+          onerror="this.style.display='none'"
+        />
+      </div>
+      <div class="md:flex-1 text-gray-900">
+        <h3 class="text-2xl font-bold mb-3">Pembuatan Neon Flex Sign</h3>
+        <p class="mb-3">
+          Eye-catching signage and neon lights for advertising, branding, and event decoration.
+        </p>
+        <a href="#" class="text-yellow-600 font-semibold hover:underline">Read More &rarr;</a>
+      </div>
+    </article>
+
+    
+    </article>
+
+    <!-- Jasa Pemilihan Fasad -->
+    <article class="md:flex md:items-center md:space-x-12">
+      <div class="md:flex-1 mb-8 md:mb-0 relative rounded shadow-lg bg-yellow-400">
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/561307b2-5b9b-4b9c-b10e-70a3b603f854.png"
+          alt="Modern facade building exterior design with clean lines and yellow frame background"
+          class="w-full h-full object-cover rounded"
+          onerror="this.style.display='none'"
+        />
+      </div>
+      <div class="md:flex-1 text-gray-900">
+        <h3 class="text-2xl font-bold mb-3">Jasa Pemilihan Fasad</h3>
+        <p class="mb-3">
+          Exterior facade design and construction services to give your building a unique identity.
+        </p>
+        <a href="#" class="text-yellow-600 font-semibold hover:underline">Read More &rarr;</a>
+      </div>
+    </article>
+
+    
+    <!-- Pembuatan Letter Akrilik -->
+    <article class="md:flex md:items-center md:space-x-12 md:flex-row-reverse">
+      <div class="md:flex-1 mb-8 md:mb-0 relative rounded shadow-lg bg-yellow-400">
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/83f73401-015a-4ad3-a992-caf2efb6dcfb.png"
+          alt="Vibrant neon flex signage light installation glowing bright in dark ambiance with yellow border"
+          class="w-full h-full object-cover rounded"
+          onerror="this.style.display='none'"
+        />
+      </div>
+      <div class="md:flex-1 text-gray-900">
+        <h3 class="text-2xl font-bold mb-3">Pembuatan Letter Akrilik</h3>
+        <p class="mb-3">
+          Custom neon flex signs for branding, advertising, and eye-catching displays.
+        </p>
+        <a href="#" class="text-yellow-600 font-semibold hover:underline">Read More &rarr;</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Klien Kami Section -->
+<section class="bg-gray-50 py-12 border-t border-gray-200">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-8">Klien Kami</h2>
+    <div class="flex justify-center flex-wrap gap-12 items-center">
+      <img
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4bf05bac-c38c-4eea-b1b9-b74ee1715903.png"
+        alt="Logo of Client A in blue and red text style"
+        class="object-contain h-12"
+      />
+      <img
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c87ff96f-cae2-4d38-8f4a-ab451c2bbdf1.png"
+        alt="Logo of Client B with abstract shapes in pastel colors"
+        class="object-contain h-12"
+      />
+      <img
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6d2c818a-49ef-415b-8ed0-9747a7a37ecd.png"
+        alt="Logo of Client C, featuring geometric shapes in orange and black"
+        class="object-contain h-12"
+      />
+      <img
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/927e9927-6c0f-4f00-9846-bda2d5a9e1b2.png"
+        alt="Logo of Client D, a modern minimalist icon in black"
+        class="object-contain h-12"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action - Mari Bekerjasama -->
+<section id="contact" class="relative bg-gray-900 text-yellow-400 py-28 text-center overflow-hidden">
+  <!-- Background Image -->
+  <img
+    src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/74ba948e-e681-4dd3-9e45-ccf86592813d.png"
+    alt="Welder worker using welding torch in industrial workshop with sparks"
+    class="absolute inset-0 w-full h-full object-cover brightness-[0.35] -z-10"
+  />
+  <!-- Gradient Overlay -->
+  <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80 -z-10"></div>
+
+  <div class="max-w-3xl mx-auto px-6 relative">
+    <h2 class="text-5xl font-extrabold mb-6 tracking-wide text-yellow-400 drop-shadow-lg">
+      Wujudkan Proyek Impian Anda Bersama Kami
+    </h2>
+    <p class="mb-10 text-lg text-gray-200 leading-relaxed max-w-2xl mx-auto">
+      Bersama <span class="font-semibold text-yellow-400">CV Glassindo</span>, setiap detail proyek Anda akan ditangani oleh tim berpengalaman dengan hasil yang berkualitas, tepat waktu, dan sesuai kebutuhan Anda.
+    </p>
+    <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20konsultasi%20tentang%20proyek"
+       target="_blank"
+       class="bg-yellow-400 text-gray-900 px-10 py-4 text-lg font-bold rounded-2xl shadow-lg hover:scale-105 hover:bg-yellow-500 hover:shadow-2xl transition transform inline-flex items-center justify-center gap-2">
+       <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+         <path d="M12 0C5.372 0 0 5.373 0 12c0 2.12.553 4.19 1.602 6.015L.06 24l6.187-1.61A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm.003 21.6a9.566 9.566 0 0 1-4.872-1.333l-.35-.207-3.676.957.982-3.584-.229-.368A9.55 9.55 0 0 1 2.4 12c0-5.302 4.302-9.6 9.6-9.6 2.566 0 4.978 1.002 6.793 2.818A9.537 9.537 0 0 1 21.6 12c0 5.298-4.302 9.6-9.597 9.6z"/>
+         <path d="M17.472 14.382c-.297-.149-1.758-.867-2.031-.967-.273-.099-.473-.149-.673.15-.198.297-.77.966-.944 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.654-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.373-.025-.522-.075-.149-.672-1.617-.921-2.215-.242-.58-.487-.5-.673-.51l-.573-.01c-.198 0-.522.074-.796.372s-1.046 1.023-1.046 2.49c0 1.467 1.071 2.879 1.219 3.078.149.198 2.107 3.223 5.104 4.515.714.308 1.27.492 1.705.63.716.228 1.367.196 1.881.119.574-.085 1.758-.718 2.006-1.41.248-.69.248-1.281.173-1.41-.074-.124-.272-.198-.57-.347z"/>
+       </svg>
+       Konsultasi Gratis Sekarang
+    </a>
+    <p class="mt-4 text-sm text-gray-300">
+      Tidak ada biaya awal. Mari kita mulai dengan diskusi singkat mengenai kebutuhan Anda.
+    </p>
+  </div>
+</section>
+
+
+
+<!-- Klien Kami Section -->
+<section aria-label="Klien Kami" class="max-w-7xl mx-auto px-6 md:px-12 py-20 bg-gray-50">
+  <div class="max-w-6xl mx-auto text-center">
+    
+    <!-- Judul -->
+    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">
+      Klien Kami
+    </h2>
+    
+    <!-- Deskripsi -->
+    <p class="text-gray-600 max-w-2xl mx-auto mb-12">
+      Mulai dari bengkel, perumahan, perkantoran,  workshop hingga perusahaan multinasional, semua telah mempercayakan proyek mereka kepada 
+      <span class="font-semibold text-gray-800">Glassindo CNC</span>.
+    </p>
+    
+    <!-- Logo Klien -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8 items-center">
+      
+      <div class="flex justify-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/10ff0c3e-ccb9-4c20-a7cb-ba96b0f54d1e.png" 
+             alt="Logo Bank BTPN" 
+             class="h-12 object-contain transition-transform duration-300 hover:scale-105" 
+             onerror="this.style.backgroundColor='#ccc'; this.alt='Bank BTPN logo';"/>
+      </div>
+
+      <div class="flex justify-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5ab5af59-de5d-40e7-8ed4-b99077e1af94.png" 
+             alt="Logo Hotel Santika" 
+             class="h-12 object-contain transition-transform duration-300 hover:scale-105" 
+             onerror="this.style.backgroundColor='#ccc'; this.alt='Hotel Santika logo';"/>
+      </div>
+
+      <div class="flex justify-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c1427a6e-ef0c-4d04-aa18-2bd1f4d0770f.png" 
+             alt="Logo WIKA" 
+             class="h-12 object-contain transition-transform duration-300 hover:scale-105" 
+             onerror="this.style.backgroundColor='#ccc'; this.alt='WIKA logo';"/>
+      </div>
+
+      <div class="flex justify-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/65fc35a8-f7c1-4bf6-aaa4-94055ef2bad0.png" 
+             alt="Logo Pertamina" 
+             class="h-12 object-contain transition-transform duration-300 hover:scale-105" 
+             onerror="this.style.backgroundColor='#ccc'; this.alt='Pertamina logo';"/>
+      </div>
+
+      <div class="flex justify-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d38b52a5-52b6-451d-bf36-7e4a5061e17a.png" 
+             alt="Logo LRT Jakarta" 
+             class="h-12 object-contain transition-transform duration-300 hover:scale-105" 
+             onerror="this.style.backgroundColor='#ccc'; this.alt='LRT Jakarta logo';"/>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="bg-gray-900 text-gray-300 mt-20">
+  <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
+
+    <!-- Brand & Sosial Media -->
+    <div class="space-y-4">
+      <h5 class="text-xl font-bold text-white">CV Glassindo CNC</h5>
+      <p class="text-sm text-gray-400">Solusi kaca & laser cutting terpercaya untuk kebutuhan industri & konstruksi.</p>
+      <div class="flex gap-4 text-yellow-400">
+   <div class="flex gap-6 items-center">
+  <!-- Instagram -->
+  <a href="#" aria-label="Instagram" class="flex items-center gap-2 hover:scale-110 transition-transform duration-300">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-7 h-7">
+      <path fill="#E4405F" d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 
+        2.633.334 3.608 1.31.975.975 1.248 2.242 1.31 
+        3.608.058 1.266.07 1.646.07 4.85s-.012 
+        3.584-.07 4.85c-.062 1.366-.335 2.633-1.31 
+        3.608-.975.975-2.242 1.248-3.608 
+        1.31-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.335-3.608-1.31-.975-.975-1.248-2.242-1.31-3.608C2.175 
+        15.747 2.163 15.367 2.163 
+        12s.012-3.584.07-4.85c.062-1.366.335-2.633 
+        1.31-3.608.975-.975 2.242-1.248 
+        3.608-1.31C8.416 2.175 8.796 2.163 
+        12 2.163zM12 5.838a6.162 6.162 0 1 0 
+        0 12.324 6.162 6.162 0 0 0 0-12.324zm0 
+        10.162a3.999 3.999 0 1 1 
+        0-7.998 3.999 3.999 0 0 1 
+        0 7.998zm6.406-11.845a1.44 
+        1.44 0 1 1-2.881 0 1.44 1.44 
+        0 0 1 2.881 0z"/>
+    </svg>
+    <span class="text-sm">Instagram</span>
+  </a>
+
+  <!-- Facebook -->
+  <a href="#" aria-label="Facebook" class="flex items-center gap-2 hover:scale-110 transition-transform duration-300">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-7 h-7">
+      <path fill="#1877F2" d="M22.675 0h-21.35C.597 0 0 
+        .597 0 1.326v21.348C0 23.403.597 24 
+        1.326 24H12.82v-9.294H9.692V11.01h3.128V8.413c0-3.1 
+        1.894-4.788 4.659-4.788 1.325 
+        0 2.464.099 2.796.143v3.24l-1.918.001c-1.504 
+        0-1.796.715-1.796 1.763v2.31h3.587l-.467 
+        3.696h-3.12V24h6.116C23.403 
+        24 24 23.403 24 22.674V1.326C24 
+        .597 23.403 0 22.675 0z"/>
+    </svg>
+    <span class="text-sm">Facebook</span>
+  </a>
+
+  <!-- TikTok -->
+  <a href="#" aria-label="TikTok" class="flex items-center gap-2 hover:scale-110 transition-transform duration-300">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" class="w-7 h-7">
+      <path fill="#000000" d="M24 4h6.2c.4 3 2.2 5.6 4.8 
+        7.2 2.4 1.4 5.2 1.8 7.8 1.4v6.2c-2.8 0-5.6-.8-8-2.2V32c0 
+        7.8-6.2 14-14 14s-14-6.2-14-14 6.2-14 
+        14-14c.6 0 1.2 0 1.8.2v6c-.6-.2-1.2-.2-1.8-.2-4.4 
+        0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8V4z"/>
+      <path fill="#25F4EE" d="M42.8 14.6v6.2c-4.2 0-8.2-1.4-11.4-3.8v4.4c3.2 
+        2.4 7.2 3.8 11.4 3.8V14.6z"/>
+      <path fill="#FE2C55" d="M18 30c0-4.4 3.6-8 8-8V14c-.6 
+        0-1.2-.2-1.8-.2-7.8 0-14 6.2-14 14s6.2 
+        14 14 14 14-6.2 14-14v-5.4c-2.2-1.4-4.8-2.4-7.4-2.6V30c0 
+        4.4-3.6 8-8 8s-8-3.6-8-8z"/>
+    </svg>
+    <span class="text-sm">TikTok</span>
+  </a>
+</div>
+
+
+
+
+      </div>
+    </div>
+
+    <!-- Kontak & Alamat -->
+    <div class="space-y-3 text-sm">
+      <h6 class="text-white font-bold">Kontak</h6>
+      <p><a href="mailto:info@sumberjaya.com" class="hover:underline text-yellow-400">info</a></p>
+      <p><a href="tel:+622153718020" class="hover:underline text-yellow-400">+62 89 8866 5198</a></p>
+      
+      <h6 class="text-white font-bold mt-4">Alamat</h6>
+      <p class="text-gray-400">
+        Jl. Wolter Mongisidi RT.21 No.48<br>
+        Dadi Mulya, Samarinda Ulu<br>
+        Kalimantan Timur 75123 – Indonesia
+      </p>
+    </div>
+
+    <!-- Maps -->
+    <div class="rounded-xl overflow-hidden shadow-lg">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.1452481781067!2d110.3695!3d-7.8014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwNDgnMDUiUyAxMTDCsDIyJzA5IkU!5e0!3m2!1sen!2sid!4v1678546900000"
+        width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+
+  </div>
+
+  <div class="bg-gray-800 text-center py-4 text-sm text-gray-400 border-t border-gray-700">
+    <p>© 2024 CV Glassindo CNC | All Rights Reserved</p>
+  </div>
+</footer>
+
+
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      if (mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.remove('hidden');
+      } else {
+        mobileMenu.classList.add('hidden');
+      }
+    });
+
+    // Skills cards interaction (highlight active)
+    const skillsCards = document.querySelectorAll('.skills-card');
+    skillsCards.forEach(card => {
+      card.addEventListener('click', () => {
+        skillsCards.forEach(c => {
+          c.classList.remove('active');
+          c.setAttribute('aria-selected', 'false');
+        });
+        card.classList.add('active');
+        card.setAttribute('aria-selected', 'true');
+      });
+      // For accessibility: keyboard enter/space activates card
+      card.addEventListener('keydown', e => {
+        if(e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          card.click();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

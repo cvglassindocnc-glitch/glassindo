@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sumber Jaya | Jasa Pembuatan Neon Flex</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom styles for accent shapes and text overlays */
+    .accent-bg-yellow {
+      background-color: #ffbb00;
+    }
+    .btn-yellow {
+      background-color: #ffbb00;
+      transition: background-color 0.3s;
+    }
+    .btn-yellow:hover {
+      background-color: #e6a600;
+    }
+    .neon-bg {
+      background-image: url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8a73fa55-b318-489b-9abd-fd48a9ddb782.png');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .neon-bg::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      z-index: 0;
+    }
+    .neon-content {
+      position: relative;
+      z-index: 5;
+    }
+    .icon-check {
+      width: 1rem;
+      height: 1rem;
+      flex-shrink: 0;
+      stroke: #ffbb00;
+      stroke-width: 3;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900 font-sans leading-relaxed">
+
+  <!-- Header -->
+  <header class="bg-stone-900 text-white sticky top-0 z-50 shadow">
+    <div class="container mx-auto flex items-center justify-between px-6 py-4">
+      <a href="#" class="flex items-center space-x-2">
+        <div class="flex items-center justify-center w-10 h-10 bg-yellow-400 text-stone-900 font-bold text-2xl rounded-md select-none">SJ</div>
+        <span class="font-semibold text-lg">SUMBER JAYA</span>
+      </a>
+      <nav class="hidden md:flex space-x-6 text-sm font-medium tracking-wide">
+        <a href="#home" class="hover:text-yellow-400 transition">Home</a>
+        <a href="#tentang" class="hover:text-yellow-400 transition">Tentang Kami</a>
+        <a href="#services" class="hover:text-yellow-400 transition">Services</a>
+        <a href="#portfolio" class="hover:text-yellow-400 transition">Galeri Portofolio</a>
+        <a href="#kontak" class="hover:text-yellow-400 transition">Kontak</a>
+      </nav>
+      <div class="hidden md:flex space-x-3">
+        <button class="btn-yellow px-4 py-2 rounded font-semibold">Konsultasi Gratis</button>
+        <button class="bg-green-600 hover:bg-green-700 px-4 py-2 rounded font-semibold">Order Sekarang</button>
+      </div>
+      <button id="mobile-menu-button" class="md:hidden focus:outline-none" aria-label="Open mobile menu">
+        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav id="mobile-menu" class="hidden bg-stone-800 text-white px-6 py-4 space-y-3 md:hidden">
+      <a href="#home" class="block hover:text-yellow-400 transition">Home</a>
+      <a href="#tentang" class="block hover:text-yellow-400 transition">Tentang Kami</a>
+      <a href="#services" class="block hover:text-yellow-400 transition">Services</a>
+      <a href="#portfolio" class="block hover:text-yellow-400 transition">Galeri Portofolio</a>
+      <a href="#kontak" class="block hover:text-yellow-400 transition">Kontak</a>
+      <div class="flex space-x-3 pt-2">
+        <button class="btn-yellow px-4 py-2 rounded font-semibold w-full">Konsultasi Gratis</button>
+        <button class="bg-green-600 hover:bg-green-700 px-4 py-2 rounded font-semibold w-full">Order Sekarang</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative neon-bg h-[400px] flex items-center justify-center text-white text-center px-6">
+    <h1 class="relative neon-content text-3xl md:text-5xl font-bold drop-shadow-lg">Jasa Pembuatan Neon Flex</h1>
+  </section>
+
+  <main class="container mx-auto px-6 py-12 space-y-20 max-w-7xl">
+
+    <!-- Section: Pembuatan Neon Flex -->
+    <section id="services" aria-label="Pembuatan Neon Flex" class="space-y-10">
+      <h1 class="text-2xl font-bold mb-4 border-l-4 border-yellow-400 pl-3 inline-block">Pembuatan Neon Flex</h1>
+      <div class="md:flex md:items-center md:space-x-10">
+        <div class="md:flex-shrink-0 relative inline-block mb-6 md:mb-0">
+          <div class="accent-bg-yellow absolute top-3 left-3 w-[270px] h-[180px] -z-10 rounded-md"></div>
+          <img
+            src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7c50caab-be46-4090-9cf4-4678e2a76e49.png"
+            alt="Papan Neon Flex warna kuning, pink, biru membentuk tulisan bar dan gelas koktail dengan gaya minimalis dan pencahayaan terang"
+            class="rounded-md shadow-lg max-w-full h-auto block relative"
+            onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/aaf4c9d0-7524-4e55-ab7f-7edcbefc53df.png';"
+          />
+        </div>
+        <div class="md:flex-1 space-y-4">
+          <p>
+            Sumber Jaya Laser Neon Flex produk unggulan kami yang menawarkan pembuatan neon flex custom. Kami menyediakan layanan neon flex berkualitas dengan desain dan teknologi modern untuk memenuhi kebutuhan promosi dan dekorasi Anda.
+          </p>
+          <p>
+            Neon Flex adalah solusi pencahayaan fleksibel dan tahan lama yang sangat cocok untuk signboard, logo, dan hiasan ruangan dengan berbagai opsi warna dan bentuk.
+          </p>
+          <div class="grid md:grid-cols-3 gap-6 mt-6">
+            <div class="flex items-start space-x-3">
+              <svg class="icon-check" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" stroke="currentColor"><path d="M20 6L9 17l-5-5"></path></svg>
+              <p>Kualitas bahan premium yang tahan lama dan hemat energi.</p>
+            </div>
+            <div class="flex items-start space-x-3">
+              <svg class="icon-check" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" stroke="currentColor"><path d="M20 6L9 17l-5-5"></path></svg>
+              <p>Desain custom sesuai kebutuhan pelanggan dengan presisi tinggi.</p>
+            </div>
+            <div class="flex items-start space-x-3">
+              <svg class="icon-check" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" stroke="currentColor"><path d="M20 6L9 17l-5-5"></path></svg>
+              <p>Proses produksi cepat dan pelayanan responsif.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Cara Order Neon Flex -->
+    <section id="order" class="md:flex md:items-center md:space-x-10">
+      <div class="md:flex-1 space-y-4">
+        <h2 class="text-xl font-bold border-l-4 border-yellow-400 pl-3 inline-block mb-4">Cara Order Neon Flex Di Sumber Jaya Laser :</h2>
+        <p>
+          Untuk memesan neon flex di Sumber Jaya Laser, Anda bisa menghubungi kami melalui kontak yang tersedia. Kami akan membantu konsultasi desain serta estimasi harga sesuai kebutuhan Anda. Setelah desain dan harga disepakati, kami akan memulai proses produksi dan pengiriman.
+        </p>
+        <p>
+          Kami menyediakan layanan lengkap mulai dari konsultasi, desain, produksi, hingga pengiriman yang dapat diandalkan. Untuk mempermudah komunikasi, silahkan hubungi via tombol WhatsApp di bawah.
+        </p>
+        <button id="whatsapp-contact" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded inline-flex items-center space-x-3 mt-3 font-semibold" aria-label="Hubungi WhatsApp Customer Service">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48a11.88 11.88 0 0 0-16.8 0A11.81 11.81 0 0 0 3 14.93a11.75 11.75 0 0 0 1.03 4.81L3 21l4.4-1.15a11.72 11.72 0 0 0 7.56 2.02h.06a11.83 11.83 0 0 0 8.4-20.4Zm-8.34 15.78a8.55 8.55 0 0 1-4.36-1.21l-.31-.18-2.61.69.69-2.54-.2-.32a8.52 8.52 0 1 1 6.79 3.56ZM15.6 13a1.11 1.11 0 0 1-.73-.32l-.32-.32a.37.37 0 0 0-.54 0l-.55.55a.36.36 0 0 1-.52 0 6.43 6.43 0 0 1-1.1-1.55.37.37 0 0 1 0-.53l.54-.54a.38.38 0 0 0 0-.54l-.31-.31a1.1 1.1 0 0 1 0-1.55l.88-.87a.35.35 0 0 1 .51 0l2.06 2.06a.36.36 0 0 1 0 .52l-.59.59a.38.38 0 0 0-.09.27 6.43 6.43 0 0 0 .82 2.07.34.34 0 0 1-.27.51Z" /></svg>
+          <span>Hubungi CS via WhatsApp</span>
+        </button>
+      </div>
+      <div class="relative mt-10 md:mt-0 md:flex-shrink-0">
+        <div class="accent-bg-yellow absolute top-6 right-6 w-64 h-48 -z-10 rounded-md"></div>
+        <img
+          class="rounded-md shadow-lg max-w-full h-auto"
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/02b9133b-78f9-4270-b935-e2829f4ca806.png"
+          alt="Wanita muda tersenyum menggunakan headset bekerja di depan komputer di kantor modern dengan pencahayaan terang"
+          onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0f3f7f50-c800-467e-a116-59ec58d2cbab.png';"
+        />
+      </div>
+    </section>
+
+    <!-- Spacer for Google Map Embed (Simulated) -->
+    <section aria-hidden="true" class="h-20"></section>
+
+    <!-- Section: Pengiriman -->
+    <section id="pengiriman" class="md:flex md:items-center md:space-x-10">
+      <div class="relative md:flex-shrink-0 order-last md:order-first mt-10 md:mt-0">
+        <div class="accent-bg-yellow absolute top-6 left-6 w-72 h-48 -z-10 rounded-md"></div>
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a47ce04f-cf71-4075-9b2e-fa42ccb8c436.png"
+          alt="Seorang wanita menerima paket dari kurir pengiriman di depan pintu rumah dengan ekspresi ramah dan bahagia"
+          class="rounded-md shadow-lg max-w-full h-auto"
+          onerror="this.src='https://placehold.co/400x280?text=Gambar+tidak+tersedia';"
+        />
+      </div>
+      <div class="md:flex-1 space-y-4">
+        <h2 class="text-xl font-bold border-l-4 border-yellow-400 pl-3 inline-block mb-4">Pengiriman</h2>
+        <p>
+          Kami menyediakan layanan pengiriman ke seluruh wilayah dengan kurir terpercaya dan kemasan aman untuk memastikan produk neon flex Anda tiba dalam kondisi sempurna.
+        </p>
+        <p>
+          Anda dapat memilih opsi pengiriman standar atau ekspres sesuai kebutuhan waktu. Dukungan tracking pengiriman juga tersedia supaya Anda dapat memantau paket secara real-time.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section: Konsumen Kami & Proyek -->
+    <section id="client-project" class="md:flex md:items-center md:space-x-10">
+      <div class="md:flex-1 space-y-4">
+        <h2 class="text-xl font-bold border-l-4 border-yellow-400 pl-3 inline-block mb-4">Konsumen Kami & Proyek</h2>
+        <p>
+          Kami telah melayani berbagai klien dari kalangan retail, perkantoran, restoran, dan industri kreatif dengan proyek neon flex yang beragam. Kepuasan pelanggan dan kualitas hasil kerja adalah prioritas utama kami.
+        </p>
+        <p>
+          Beberapa proyek besar dan kolaborasi eksklusif telah kami realisasikan, membuktikan profesionalisme dan kemampuan kami dalam memenuhi ekspektasi pelanggan di berbagai sektor.
+        </p>
+      </div>
+      <div class="relative md:flex-shrink-0 mt-10 md:mt-0">
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6176f33c-2709-407b-b527-ae70bfe70c43.png"
+          alt="Pria dan wanita yang mengenakan helm keselamatan tersenyum berdiskusi dalam lokasi proyek pabrik modern dengan pencahayaan alami"
+          class="rounded-md shadow-lg max-w-full h-auto"
+          onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7c101f0e-377a-4ec5-ba51-3dd9d543699e.png';"
+        />
+      </div>
+    </section>
+
+    <!-- Section: Contoh Neon Flex -->
+    <section id="portfolio" class="space-y-6">
+      <h2 class="text-center text-xl font-bold">Contoh Neon Flex Yang Bisa Kami Kerjakan</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/441b1664-5ea8-49da-bf58-e565896504a9.png" alt="Simbol bintang neon warna kuning bersinar terang di latar hitam" class="rounded shadow" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/51d81c4b-b1aa-48e5-8893-df1bb286c78a.png'"/>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4ef214a7-baac-4005-8c78-70720c876a1e.png" alt="Bentuk hati berwarna neon pink dengan efek cahaya yang menyala pada latar gelap" class="rounded shadow" onerror="this.src='https://placehold.co/250x150?text=Gambar+tidak+tersedia'"/>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8bed691c-5973-4ca1-8339-d461d546080e.png" alt="Teks neon biru bertuliskan motivasi dengan efek glow menyala di latar hitam" class="rounded shadow" onerror="this.src='https://placehold.co/250x150?text=Gambar+tidak+tersedia'"/>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/dc01552f-1d16-4dc1-9e8b-3c780516c3dc.png" alt="Tulisan neon berwarna oranye menyala dengan kata 'Cool' di latar gelap" class="rounded shadow" onerror="this.src='https://placehold.co/250x150?text=Gambar+tidak+tersedia'"/>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9cd3571f-9b13-4fbd-8e22-647dc5f5229a.png" alt="Gambar neon hijau berbentuk burger dengan efek cahaya terang di latar hitam" class="rounded shadow" onerror="this.src='https://placehold.co/250x150?text=Gambar+tidak+tersedia'"/>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/591bc39a-741b-40e8-9f01-068885c86f01.png" alt="Teks dan simbol bar neon berwarna kuning dan pink menyala pada latar gelap" class="rounded shadow" onerror="this.src='https://placehold.co/250x150?text=Gambar+tidak+tersedia'"/>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8faa85b9-c47f-4d82-b82b-9f932860a37f.png" alt="Tulisan NEON berwarna merah menyala dengan efek cahaya pada latar hitam" class="rounded shadow" onerror="this.src='https://placehold.co/250x150?text=Gambar+tidak+tersedia'"/>
+      </div>
+    </section>
+
+    <!-- Contact Call to Action Section -->
+    <section id="kontak" class="relative neon-bg h-[400px] flex flex-col items-center justify-center text-white text-center px-6">
+      <div class="neon-content max-w-xl">
+        <h2 class="text-3xl lg:text-4xl font-bold mb-4 drop-shadow-lg">Kontak Jasa Pembuatan Neon Flex</h2>
+        <p class="mb-6 drop-shadow-md">Hubungi kami untuk konsultasi, informasi lebih lanjut, dan pemesanan neon flex yang sesuai dengan kebutuhan bisnis atau personal Anda.</p>
+        <button class="btn-yellow px-8 py-3 rounded font-bold mb-4 hover:bg-yellow-500">Hubungi Kami Sekarang</button>
+        <button id="whatsapp-footer" class="bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded font-semibold inline-flex items-center space-x-3" aria-label="Hubungi WhatsApp Customer Service">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-6 h-6" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48a11.88 11.88 0 0 0-16.8 0A11.81 11.81 0 0 0 3 14.93a11.75 11.75 0 0 0 1.03 4.81L3 21l4.4-1.15a11.72 11.72 0 0 0 7.56 2.02h.06a11.83 11.83 0 0 0 8.4-20.4Zm-8.34 15.78a8.55 8.55 0 0 1-4.36-1.21l-.31-.18-2.61.69.69-2.54-.2-.32a8.52 8.52 0 1 1 6.79 3.56ZM15.6 13a1.11 1.11 0 0 1-.73-.32l-.32-.32a.37.37 0 0 0-.54 0l-.55.55a.36.36 0 0 1-.52 0 6.43 6.43 0 0 1-1.1-1.55.37.37 0 0 1 0-.53l.54-.54a.38.38 0 0 0 0-.54l-.31-.31a1.1 1.1 0 0 1 0-1.55l.88-.87a.35.35 0 0 1 .51 0l2.06 2.06a.36.36 0 0 1 0 .52l-.59.59a.38.38 0 0 0-.09.27 6.43 6.43 0 0 0 .82 2.07.34.34 0 0 1-.27.51Z" /></svg>
+          <span>Hubungi CS via WhatsApp</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-stone-900 text-stone-400 mt-16 pt-12 pb-8">
+    <div class="container mx-auto px-6 max-w-7xl grid grid-cols-1 md:grid-cols-4 gap-10">
+      <div>
+        <h3 class="text-yellow-400 font-bold mb-3">Tentang Kami</h3>
+        <p class="text-sm leading-relaxed">
+          Sumber Jaya Laser adalah penyedia jasa pembuatan neon flex dengan kualitas premium dan layanan profesional. Kami mendukung berbagai proyek usaha dan promosi kreatif.
+        </p>
+        <a href="#kontak" class="inline-block mt-3 text-yellow-400 font-semibold hover:underline">Hubungi Kami</a>
+      </div>
+      <div>
+        <h3 class="text-yellow-400 font-bold mb-3">Halaman</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#home" class="hover:text-yellow-400">Home</a></li>
+          <li><a href="#tentang" class="hover:text-yellow-400">Tentang Kami</a></li>
+          <li><a href="#services" class="hover:text-yellow-400">Services</a></li>
+          <li><a href="#portfolio" class="hover:text-yellow-400">Galeri Portofolio</a></li>
+          <li><a href="#kontak" class="hover:text-yellow-400">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-yellow-400 font-bold mb-3">Lokasi</h3>
+        <address class="not-italic text-sm space-y-2">
+          <p>Jl. Industri Raya No.123</p>
+          <p>Kawasan Bisnis Sumber Jaya, Kota Industri</p>
+          <p>Telepon: (021) 1234 5678</p>
+          <p>Email: info@sumberjayalaser.id</p>
+        </address>
+      </div>
+      <div class="flex flex-col justify-end items-start md:items-end">
+        <span class="mb-2 font-semibold text-yellow-400">© 2024 Sumber Jaya Laser</span>
+        <a href="mailto:info@sumberjayalaser.id" class="text-yellow-400 hover:underline text-sm">Kirim Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Toggle mobile menu
+    const mobileMenuBtn = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // WhatsApp contact button alert (simulate real contact)
+    const whatsappButtons = document.querySelectorAll('#whatsapp-contact, #whatsapp-footer');
+    whatsappButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const phoneNumber = '6281234567890'; // Example phone number with country code Indonesia +62
+        const text = encodeURIComponent('Halo, saya ingin konsultasi pembuatan Neon Flex.');
+        window.open(`https://wa.me/${phoneNumber}?text=${text}`, '_blank');
+      });
+    });
+  </script>
+</body>
+</html>
+
+```

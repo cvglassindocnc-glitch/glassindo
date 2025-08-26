@@ -1,0 +1,587 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV Glassindo CNC</title>
+  <link rel="icon" type="image/png" href="images/logogls.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom scrollbars for better UI */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background-color: #fbbf24; /* amber-400 */
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    /* For focus outline improvement */
+    :focus-visible {
+      outline: 3px solid #fbbf24;
+      outline-offset: 2px;
+    }
+    /* Header nav highlight */
+    nav a:hover,
+    nav a:focus {
+      color: #fbbf24;
+    }
+    /* Button inline icon alignment */
+    button svg {
+      transition: transform 0.3s ease;
+    }
+    button:hover svg,
+    button:focus svg {
+      transform: translateX(6px);
+    }
+  </style>
+</head>
+
+<!-- Floating WhatsApp Button with Always-visible Tooltip -->
+<div class="fixed bottom-6 right-6 z-50 flex items-center space-x-2">
+  <!-- Tooltip Always Visible -->
+  <div class="bg-black text-white text-xs font-medium rounded-md px-3 py-1 shadow-lg whitespace-nowrap">
+    Konsultasi Gratis Sekarang
+  </div>
+
+ <!-- WhatsApp Button -->
+<a href="https://wa.me/628988665198" 
+   target="_blank" 
+   aria-label="Chat via WhatsApp"
+   class="bg-green-500 hover:bg-green-600 text-white rounded-full p-4 shadow-lg transition transform hover:scale-110 flex items-center justify-center">
+  <!-- WhatsApp Official Icon -->
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="w-6 h-6 fill-current">
+    <path d="M16.001 3.2c-7.083 0-12.8 5.716-12.8 12.8 0 2.257.59 4.437 1.713 6.378L3.2 28.8l6.641-1.687a12.752 12.752 0 0 0 6.16 1.575h.001c7.083 0 12.8-5.716 12.8-12.8s-5.717-12.688-12.801-12.688zm0 23.285h-.001a10.48 10.48 0 0 1-5.34-1.467l-.382-.227-3.944.999 1.05-3.815-.249-.392a10.514 10.514 0 0 1-1.634-5.628c0-5.787 4.71-10.497 10.5-10.497 2.805 0 5.438 1.092 7.414 3.073a10.451 10.451 0 0 1 3.086 7.423c0 5.787-4.71 10.528-10.5 10.528zm5.748-7.865c-.314-.157-1.857-.915-2.145-1.019-.287-.106-.497-.157-.707.157-.21.315-.808 1.019-.99 1.229-.181.209-.363.236-.678.079-.314-.158-1.327-.488-2.526-1.559-.933-.826-1.563-1.846-1.744-2.161-.181-.314-.019-.483.137-.64.141-.14.315-.366.472-.548.157-.183.21-.315.315-.525.105-.21.053-.393-.027-.55-.079-.158-.707-1.693-.97-2.32-.255-.58-.515-.5-.707-.51l-.602-.012c-.21 0-.55.079-.839.394-.289.315-1.101 1.073-1.101 2.62 0 1.546 1.128 3.039 1.286 3.248.157.209 2.22 3.527 5.378 4.813.752.324 1.34.518 1.8.662.756.24 1.443.207 1.987.126.606-.091 1.857-.759 2.12-1.492.262-.733.262-1.343.183-1.492-.078-.147-.289-.236-.604-.393z"/>
+  </svg>
+</a>
+
+</div>
+
+
+
+<body class="font-sans bg-white text-gray-900 leading-relaxed">
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-black bg-opacity-60 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-16">
+      <a href="#" class="flex items-center gap-3">
+       <div class="w-9 h-9 rounded-sm flex items-center justify-center border border-yellow-500 bg-white overflow-hidden">
+          <img src="images/logogls.png" alt="Logo CV Glassindo CNC" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <div class="text-yellow-400 font-bold leading-none text-sm">CV Glassindo CNC</div>
+          <div class="text-yellow-300 text-xs italic -mt-0.5">Router cutting</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex gap-8 text-yellow-300 font-semibold text-sm tracking-wide" aria-label="Primary">
+        <a href="#home" class="hover:text-yellow-400 focus:text-yellow-400 focus:outline-none transition">home</a>
+        <a href="#layanan" class="hover:text-yellow-400 focus:text-yellow-400 focus:outline-none transition">Layanan</a>
+        <a href="#galeri" class="hover:text-yellow-400 focus:text-yellow-400 focus:outline-none transition">Galeri Portfolio</a>
+        <a href="#kontak" class="hover:text-yellow-400 focus:text-yellow-400 focus:outline-none transition">Kontak</a>
+      </nav>
+      <div class="hidden md:flex gap-4">
+        <a href="https://wa.me/6281380200900" target="_blank" 
+   class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 focus:ring-2 focus:ring-green-400 focus:outline-none rounded-full px-4 py-1 text-white font-semibold text-xs shadow-md transition">
+  <!-- Icon WhatsApp -->
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="h-4 w-4 fill-current">
+    <path d="M16 .8C7.6.8.8 7.6.8 16c0 3 .8 5.9 2.5 8.3L.8 31.2l7.2-2.3c2.3 1.2 4.9 1.8 7.6 1.8 8.4 0 15.2-6.8 15.2-15.2S24.4.8 16 .8zm0 27.6c-2.4 0-4.7-.6-6.8-1.7l-.5-.3-4.3 1.4 1.4-4.2-.3-.5c-1.6-2.1-2.5-4.6-2.5-7.3C3 9 9 3 16 3s13 6 13 13-6 12.9-13 12.9zm7.5-9.7c-.4-.2-2.2-1.1-2.5-1.3s-.6-.2-.9.2-1.1 1.3-1.4 1.6-.5.3-.9.1c-.4-.2-1.6-.6-3-2-1.1-1-1.8-2.3-2-2.6s0-.6.2-.8c.2-.2.4-.5.6-.7.2-.2.3-.4.5-.7.2-.2.1-.4 0-.6-.1-.2-.9-2.2-1.3-3s-.7-.7-1-.7h-.8c-.3 0-.6.1-.9.4s-1.2 1.1-1.2 2.6 1.2 3 1.3 3.2c.2.2 2.3 3.6 5.6 5.1.8.3 1.5.6 2 .7.8.2 1.6.2 2.2.1.7-.1 2.2-.9 2.5-1.7s.3-1.5.2-1.7c0-.2-.4-.3-.8-.5z"/>
+  </svg>
+  WhatsApp
+</a>
+
+        <a href="tel:+02164317378" class="inline-flex items-center gap-2 bg-yellow-600 hover:bg-yellow-700 focus:bg-yellow-700 focus:outline-none rounded-full px-4 py-1 text-white font-semibold text-xs shadow-md transition">
+          089-8665-198
+        </a>
+      </div>
+      <button aria-label="Open menu" id="mobile-menu-button" class="md:hidden text-yellow-300 hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <nav id="mobile-menu" class="hidden md:hidden bg-black bg-opacity-90 text-yellow-300 font-semibold text-base px-6 pb-4 space-y-4" aria-label="Mobile Primary">
+      <a href="#home" class="hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">Home</a>
+      <a href="#layanan" class="block hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">Layanan</a>
+      <a href="#galeri" class="block hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">Galeri Portfolio</a>
+      <a href="#kontak" class="block hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">Kontak</a>
+      <a href="tel:+628988665198" class="block hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">+62 898-806-65198</a>
+     
+    </nav>
+  </header>
+
+ <!-- Hero Section -->
+<section aria-label="Layanan jasa laser cutting" 
+  class="relative pt-20 md:pt-32 h-[520px] md:h-[640px] bg-black overflow-hidden">
+
+  <!-- Background -->
+  <img src="images/bg-index.jpg" 
+       alt="Background" 
+       class="absolute inset-0 w-full h-full object-cover opacity-50"
+       onerror="this.style.backgroundColor='#000'; this.alt='Background image not available';"/>
+
+  <!-- Content -->
+  <div class="relative max-w-7xl mx-auto px-6 md:px-12 h-full flex flex-col justify-center">
+
+    <!-- Heading -->
+    <h1 class="text-white text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight max-w-3xl drop-shadow-lg select-none">
+      Layanan Jasa<br class="hidden sm:block"/> Router Cutting
+    </h1>
+
+    <!-- Description -->
+    <p class="mt-4 max-w-xl text-yellow-400 font-medium text-base sm:text-lg drop-shadow-md">
+      CV Glassindo CNC siap memenuhi kebutuhan Router cutting Anda dengan presisi tinggi. 
+      Didukung mesin modern berteknologi canggih, kami mampu memotong berbagai material 
+      dan mengerjakan fabrikasi berkualitas unggul. Pemesanan mudah via website atau WhatsApp, 
+      tim kami langsung siap membantu.
+    </p>
+
+     <!-- CTA Buttons -->
+    <div class="mt-6 flex flex-col sm:flex-row gap-3 sm:gap-4">
+      <!-- Button Minta Penawaran ke WhatsApp -->
+      <a href="https://wa.me/628988665198" target="_blank"
+         class="inline-flex items-center justify-center bg-yellow-500 hover:bg-yellow-600 focus:ring-2 focus:ring-yellow-400 text-black font-bold text-sm sm:text-base px-5 py-3 rounded-md shadow-lg transition">
+        Minta Penawaran
+      </a>
+</section>
+
+
+<!-- Siapa Kami Section -->
+<section aria-label="Siapa Kami" class="max-w-7xl mx-auto px-6 md:px-12 py-20 bg-white">
+  <div class="grid grid-cols-1 lg:grid-cols-4 gap-8 max-w-6xl mx-auto items-center">
+    <div class="lg:col-span-1 flex justify-center">
+      <img 
+        src="images/about3.jpg" 
+        alt="Close-up view of precise laser cutting machine" 
+        class="rounded-lg shadow-xl object-cover max-h-[500px] border-4 border-yellow-400"
+      />
+    </div>
+    <div class="lg:col-span-3 space-y-6">
+      <h2 class="text-3xl font-extrabold tracking-wide text-gray-900">Siapa Kami</h2>
+      <p class="text-lg leading-relaxed text-gray-700">
+        <span class="font-bold">CV Glassindo CNC</span> 
+Kami adalah penyedia jasa CNC Router di Kalimantan Timur yang melayani pemotongan dan ukir presisi untuk berbagai material seperti ACP, acrylic, plywood, HPL, dan kayu meubel.
+Dengan teknologi mesin CNC yang akurat, kami membantu mewujudkan desain kreatif dan kebutuhan industri dengan hasil yang rapi, cepat, dan sesuai spesifikasi.  
+      </p>
+      <blockquote class="border-l-4 border-yellow-400 pl-4 italic text-gray-800">
+       "Visi kami adalah menjadi penyedia layanan CNC Router yang terpercaya dan unggul dalam kualitas, menghadirkan hasil presisi tinggi untuk mendukung inovasi desain dan kebutuhan industri kreatif di Kalimantan Tmur."
+      </blockquote>
+     
+    </div>
+  </div>
+</section>
+
+<!-- Layanan Fabrikasi Section -->
+<section id="layanan" class="max-w-7xl mx-auto px-6 md:px-12 py-14 md:py-20 bg-gradient-to-r from-yellow-50 to-yellow-100">
+  <div class="max-w-6xl mx-auto space-y-8">
+    <div class="text-center">
+      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900">Layanan CNC Router Presisi Tinggi</h2>
+      <div class="w-14 h-1 bg-yellow-500 rounded-full mt-2 mb-4 mx-auto"></div>
+      <p class="text-gray-700 leading-relaxed md:text-lg max-w-3xl mx-auto">
+        Didukung dengan mesin canggih dan presisi, kami dapat melayani pemotongan dan ukir segala jenis material seperti kayu, acrylic, ACP, dan HPL dengan berbagai variasi ketebalan untuk memenuhi kebutuhan segala jenis industri.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <article class="p-4 bg-white rounded-lg shadow-md hover:shadow-xl transition">
+        <img src="images/exterior.jpg" alt="Exterior view" class="rounded-md object-cover h-40 w-full"/>
+        <h3 class="font-bold text-lg mt-3">Eksterior Bangunan</h3>
+        <p class="text-sm text-gray-600 leading-relaxed">Dekorasi laser cutting untuk keindahan dan multifungsi pada panel facade serta panel laser cutting metal yang artistik.</p>
+      </article>
+      <article class="p-4 bg-white rounded-lg shadow-md hover:shadow-xl transition">
+        <img src="images/interior.jpg" alt="Interior" class="rounded-md object-cover h-40 w-full"/>
+        <h3 class="font-bold text-lg mt-3">Interior Ruangan</h3>
+        <p class="text-sm text-gray-600 leading-relaxed">Panel yang dibuat menggunakan laser cutting untuk fleksibilitas serta berbagai konsep interior ruangan.</p>
+      </article>
+      <article class="p-4 bg-white rounded-lg shadow-md hover:shadow-xl transition">
+        <img src="images/kontruksi.jpg" alt="Konstruksi" class="rounded-md object-cover h-40 w-full"/>
+        <h3 class="font-bold text-lg mt-3">Industri Konstruksi</h3>
+        <p class="text-sm text-gray-600 leading-relaxed">Dengan ketepatan waktu produksi dan kinerja yang baik, kami dapat memberikan solusi untuk berbagai kebutuhan proyek konstruksi seperti panel dinding ACP, fasad bangunan, papan petunjuk, dll.</p>
+      </article>
+      <article class="p-4 bg-white rounded-lg shadow-md hover:shadow-xl transition">
+        <img src="images/neonbox.jpg" alt="Periklanan" class="rounded-md object-cover h-40 w-full"/>
+        <h3 class="font-bold text-lg mt-3">Industri Periklanan</h3>
+        <p class="text-sm text-gray-600 leading-relaxed">Industri periklanan adalah bidang menarik untuk memproduksi berbagai pesan dan media luar ruang dengan material laser metal seperti lettering, neon box, papan nama, display booth, dll.</p>
+      </article>
+    </div>
+    <div class="text-center">
+      <a href="layanan.html" class="inline-block bg-yellow-500 hover:bg-yellow-600 text-black font-semibold py-2 px-6 rounded-full shadow-md transition text-sm">Lihat Selengkapnya</a>
+    </div>
+  </div>
+</section>
+
+
+
+ <!-- Cara Kerja Kami Section -->
+<section id="cara-kerja-kami" aria-label="Cara kerja kami" class="relative max-w-7xl mx-auto px-6 md:px-12 py-20">
+  <div class="relative grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+    
+    <!-- Gambar -->
+    <div>
+      <img 
+        src="images/cnc2.jpg" 
+        alt="Close up of an industrial laser cutting machine emitting bright sparks while cutting metal" 
+        class="rounded-xl w-full h-64 md:h-[400px] object-cover shadow-lg brightness-90"
+        onerror="this.style.backgroundColor='#222'; this.alt='Industrial laser cutting machine with sparks';"
+      />
+    </div>
+
+    <!-- Teks -->
+    <div class="bg-black bg-opacity-90 text-white p-6 md:p-8 rounded-xl shadow-lg">
+      <h2 class="text-2xl font-extrabold mb-4 border-l-4 border-yellow-400 pl-3">
+        Cara Kerja Kami
+      </h2>
+      <p class="text-sm leading-relaxed mb-3">
+        Memberikan solusi dan kelancaran pengerjaan laser cutting di CV Glassindo CNC dengan beberapa langkah sederhana:
+      </p>
+      <ul class="list-inside list-disc space-y-2 text-yellow-400 text-sm">
+        <li>Melayani pesanan dengan mesin laser cutting terbaik untuk akurasi maksimal.</li>
+        <li>Membuat desain & gambar kerja sesuai kebutuhan proyek.</li>
+        <li>Kontrol kualitas ketat di seluruh proses produksi.</li>
+        <li>Customer service siap melayani & memberikan update pengerjaan.</li>
+        <li>Produk siap dikirim dengan aman dan tepat waktu.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Kenapa Memilih Kami Section -->
+<section aria-label="Kenapa memilih kami" class="bg-yellow-400 py-20">
+  <div class="max-w-7xl mx-auto px-6 md:px-12 text-gray-900 text-center">
+    <!-- Judul -->
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Kenapa Memilih Kami?</h2>
+    <p class="max-w-3xl mx-auto mb-12 text-lg text-yellow-900">
+      Selama lebih dari <span class="font-bold">10 tahun</span> kami telah melayani ratusan klien dari berbagai latar belakang. 
+      Kini saatnya Anda merasakan layanan kami.
+    </p>
+
+    <!-- Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+      <!-- Item 1 -->
+      <article class="bg-white shadow-md rounded-2xl p-6 hover:shadow-xl transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Keahlian" class="w-14 h-14 mx-auto mb-4">
+        <h3 class="font-semibold text-xl mb-2">Keahlian</h3>
+        <p class="text-sm text-gray-700">Operator ahli untuk setiap mesin yang kami miliki, memastikan hasil terbaik.</p>
+      </article>
+
+      <!-- Item 2 -->
+      <article class="bg-white shadow-md rounded-2xl p-6 hover:shadow-xl transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/4315/4315445.png" alt="Kualitas" class="w-14 h-14 mx-auto mb-4">
+        <h3 class="font-semibold text-xl mb-2">Kualitas</h3>
+        <p class="text-sm text-gray-700">Kami menerapkan standar kualitas terbaik dalam setiap tahap produksi.</p>
+      </article>
+
+      <!-- Item 3 -->
+      <article class="bg-white shadow-md rounded-2xl p-6 hover:shadow-xl transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/3132/3132517.png" alt="Mesin" class="w-14 h-14 mx-auto mb-4">
+        <h3 class="font-semibold text-xl mb-2">Mesin</h3>
+        <p class="text-sm text-gray-700">Menggunakan mesin sesuai kebutuhan terkini & terbaik di industri.</p>
+      </article>
+
+      <!-- Item 4 -->
+      <article class="bg-white shadow-md rounded-2xl p-6 hover:shadow-xl transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/2910/2910768.png" alt="Harga" class="w-14 h-14 mx-auto mb-4">
+        <h3 class="font-semibold text-xl mb-2">Harga</h3>
+        <p class="text-sm text-gray-700">Efisiensi biaya tanpa mengorbankan kualitas hasil pekerjaan mesin.</p>
+      </article>
+
+      <!-- Item 5 -->
+      <article class="bg-white shadow-md rounded-2xl p-6 hover:shadow-xl transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/3655/3655572.png" alt="Teknologi" class="w-14 h-14 mx-auto mb-4">
+        <h3 class="font-semibold text-xl mb-2">Teknologi</h3>
+        <p class="text-sm text-gray-700">Platform produksi kami selalu mengikuti perkembangan teknologi terbaru.</p>
+      </article>
+
+      <!-- Item 6 -->
+      <article class="bg-white shadow-md rounded-2xl p-6 hover:shadow-xl transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/2942/2942620.png" alt="Pengalaman" class="w-14 h-14 mx-auto mb-4">
+        <h3 class="font-semibold text-xl mb-2">Pengalaman</h3>
+        <p class="text-sm text-gray-700">Berpengalaman melayani klien dari bengkel kecil hingga perusahaan multinasional.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Galeri Hasil Kerja Section -->
+<section id="galeri" aria-label="Galeri Hasil Kerja" class="max-w-7xl mx-auto px-6 md:px-12 py-20 bg-white">
+  <div class="text-center mb-12">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">Galeri Hasil Kerja</h2>
+    <div class="w-14 h-1 bg-yellow-500 rounded-full mt-3 mx-auto"></div>
+    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+      Beberapa dokumentasi hasil kerja layanan <span class="font-bold">CV Glassindo CNC</span> 
+      dalam proyek interior, eksterior, hingga industri kreatif.
+    </p>
+  </div>
+
+  <!-- Grid Galeri -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+    <div class="relative group overflow-hidden rounded-lg shadow-md">
+      <img src="images/fasad.jpg" alt="Hasil kerja laser cutting panel dekoratif" 
+           class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+      
+    </div>
+    <div class="relative group overflow-hidden rounded-lg shadow-md">
+      <img src="images/fasad1.jpg" alt="Desain interior dengan CNC Router" 
+           class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+     
+    </div>
+    <div class="relative group overflow-hidden rounded-lg shadow-md">
+      <img src="images/fasad2.jpg" alt="Fasad bangunan dengan laser cutting" 
+           class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+     
+    </div>
+    <div class="relative group overflow-hidden rounded-lg shadow-md">
+      <img src="images/fasad3.jpg" alt="Neon box hasil cutting dan finishing" 
+           class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+      
+    </div>
+    <div class="relative group overflow-hidden rounded-lg shadow-md">
+      <img src="images/fasad4.jpg" alt="Ukiran CNC kayu furnitur" 
+           class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+      
+    </div>
+    <div class="relative group overflow-hidden rounded-lg shadow-md">
+      <img src="images/neonbox.jpg" alt="Detail cutting acrylic" 
+           class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+      
+    </div>
+  </div>
+ 
+</section>
+
+<!-- Call to Action - Mari Bekerjasama -->
+<section id="contact" class="relative bg-gray-900 text-yellow-400 py-28 text-center overflow-hidden">
+  <!-- Background Image -->
+  <img
+    src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/74ba948e-e681-4dd3-9e45-ccf86592813d.png"
+    alt="Welder worker using welding torch in industrial workshop with sparks"
+    class="absolute inset-0 w-full h-full object-cover brightness-[0.35] -z-10"
+  />
+  <!-- Gradient Overlay -->
+  <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80 -z-10"></div>
+
+  <div class="max-w-3xl mx-auto px-6 relative">
+    <h2 class="text-5xl font-extrabold mb-6 tracking-wide text-yellow-400 drop-shadow-lg">
+      Wujudkan Proyek Impian Anda Bersama Kami
+    </h2>
+    <p class="mb-10 text-lg text-gray-200 leading-relaxed max-w-2xl mx-auto">
+      Bersama <span class="font-semibold text-yellow-400">CV Glassindo</span>, setiap detail proyek Anda akan ditangani oleh tim berpengalaman dengan hasil yang berkualitas, tepat waktu, dan sesuai kebutuhan Anda.
+    </p>
+    <a href="https://wa.me/628988665198?text=Halo%20saya%20ingin%20konsultasi%20tentang%20proyek"
+       target="_blank"
+       class="bg-yellow-400 text-gray-900 px-10 py-4 text-lg font-bold rounded-2xl shadow-lg hover:scale-105 hover:bg-yellow-500 hover:shadow-2xl transition transform inline-flex items-center justify-center gap-2">
+       <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+         <path d="M12 0C5.372 0 0 5.373 0 12c0 2.12.553 4.19 1.602 6.015L.06 24l6.187-1.61A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm.003 21.6a9.566 9.566 0 0 1-4.872-1.333l-.35-.207-3.676.957.982-3.584-.229-.368A9.55 9.55 0 0 1 2.4 12c0-5.302 4.302-9.6 9.6-9.6 2.566 0 4.978 1.002 6.793 2.818A9.537 9.537 0 0 1 21.6 12c0 5.298-4.302 9.6-9.597 9.6z"/>
+         <path d="M17.472 14.382c-.297-.149-1.758-.867-2.031-.967-.273-.099-.473-.149-.673.15-.198.297-.77.966-.944 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.654-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.373-.025-.522-.075-.149-.672-1.617-.921-2.215-.242-.58-.487-.5-.673-.51l-.573-.01c-.198 0-.522.074-.796.372s-1.046 1.023-1.046 2.49c0 1.467 1.071 2.879 1.219 3.078.149.198 2.107 3.223 5.104 4.515.714.308 1.27.492 1.705.63.716.228 1.367.196 1.881.119.574-.085 1.758-.718 2.006-1.41.248-.69.248-1.281.173-1.41-.074-.124-.272-.198-.57-.347z"/>
+       </svg>
+       Konsultasi Gratis Sekarang
+    </a>
+    <p class="mt-4 text-sm text-gray-300">
+      Tidak ada biaya awal. Mari kita mulai dengan diskusi singkat mengenai kebutuhan Anda.
+    </p>
+  </div>
+</section>
+
+
+
+<!-- Klien Kami Section -->
+<!-- <section aria-label="Klien Kami" class="max-w-7xl mx-auto px-6 md:px-12 py-20 bg-gray-50">
+  <div class="max-w-6xl mx-auto text-center"> -->
+    
+    <!-- Judul -->
+    <!-- <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">
+      Klien Kami
+    </h2> -->
+    
+    <!-- Deskripsi -->
+    <!-- <p class="text-gray-600 max-w-2xl mx-auto mb-12">
+      Mulai dari bengkel, perumahan, perkantoran,  workshop hingga perusahaan multinasional, semua telah mempercayakan proyek mereka kepada 
+      <span class="font-semibold text-gray-800">Glassindo CNC</span>.
+    </p> -->
+    
+    <!-- Logo Klien -->
+    <!-- <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8 items-center">
+      
+      <div class="flex justify-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/10ff0c3e-ccb9-4c20-a7cb-ba96b0f54d1e.png" 
+             alt="Logo Bank BTPN" 
+             class="h-12 object-contain transition-transform duration-300 hover:scale-105" 
+             onerror="this.style.backgroundColor='#ccc'; this.alt='Bank BTPN logo';"/>
+      </div>
+
+      <div class="flex justify-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5ab5af59-de5d-40e7-8ed4-b99077e1af94.png" 
+             alt="Logo Hotel Santika" 
+             class="h-12 object-contain transition-transform duration-300 hover:scale-105" 
+             onerror="this.style.backgroundColor='#ccc'; this.alt='Hotel Santika logo';"/>
+      </div>
+
+      <div class="flex justify-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c1427a6e-ef0c-4d04-aa18-2bd1f4d0770f.png" 
+             alt="Logo WIKA" 
+             class="h-12 object-contain transition-transform duration-300 hover:scale-105" 
+             onerror="this.style.backgroundColor='#ccc'; this.alt='WIKA logo';"/>
+      </div>
+
+      <div class="flex justify-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/65fc35a8-f7c1-4bf6-aaa4-94055ef2bad0.png" 
+             alt="Logo Pertamina" 
+             class="h-12 object-contain transition-transform duration-300 hover:scale-105" 
+             onerror="this.style.backgroundColor='#ccc'; this.alt='Pertamina logo';"/>
+      </div>
+
+      <div class="flex justify-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d38b52a5-52b6-451d-bf36-7e4a5061e17a.png" 
+             alt="Logo LRT Jakarta" 
+             class="h-12 object-contain transition-transform duration-300 hover:scale-105" 
+             onerror="this.style.backgroundColor='#ccc'; this.alt='LRT Jakarta logo';"/>
+      </div>
+      
+    </div>
+  </div>
+</section> -->
+
+
+
+<footer id="kontak" class="bg-gray-900 text-gray-300 mt-20">
+  <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
+
+    <!-- Brand & Sosial Media -->
+    <div class="space-y-4">
+      <h5 class="text-xl font-bold text-white">CV Glassindo CNC</h5>
+      <p class="text-sm text-gray-400">Solusi  cutting Router terpercaya untuk kebutuhan industri & konstruksi.</p>
+      <div class="flex gap-4 text-yellow-400">
+   <div class="flex gap-6 items-center">
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/glassindocnc.samarinda?igsh=MWNxdWlxcmE4MHBhYQ==" aria-label="Instagram" class="flex items-center gap-2 hover:scale-110 transition-transform duration-300">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-7 h-7">
+      <path fill="#E4405F" d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 
+        2.633.334 3.608 1.31.975.975 1.248 2.242 1.31 
+        3.608.058 1.266.07 1.646.07 4.85s-.012 
+        3.584-.07 4.85c-.062 1.366-.335 2.633-1.31 
+        3.608-.975.975-2.242 1.248-3.608 
+        1.31-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.335-3.608-1.31-.975-.975-1.248-2.242-1.31-3.608C2.175 
+        15.747 2.163 15.367 2.163 
+        12s.012-3.584.07-4.85c.062-1.366.335-2.633 
+        1.31-3.608.975-.975 2.242-1.248 
+        3.608-1.31C8.416 2.175 8.796 2.163 
+        12 2.163zM12 5.838a6.162 6.162 0 1 0 
+        0 12.324 6.162 6.162 0 0 0 0-12.324zm0 
+        10.162a3.999 3.999 0 1 1 
+        0-7.998 3.999 3.999 0 0 1 
+        0 7.998zm6.406-11.845a1.44 
+        1.44 0 1 1-2.881 0 1.44 1.44 
+        0 0 1 2.881 0z"/>
+    </svg>
+    <span class="text-sm">Instagram</span>
+  </a>
+
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/glassindo.cnc.samarinda/" aria-label="Facebook" class="flex items-center gap-2 hover:scale-110 transition-transform duration-300">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-7 h-7">
+      <path fill="#1877F2" d="M22.675 0h-21.35C.597 0 0 
+        .597 0 1.326v21.348C0 23.403.597 24 
+        1.326 24H12.82v-9.294H9.692V11.01h3.128V8.413c0-3.1 
+        1.894-4.788 4.659-4.788 1.325 
+        0 2.464.099 2.796.143v3.24l-1.918.001c-1.504 
+        0-1.796.715-1.796 1.763v2.31h3.587l-.467 
+        3.696h-3.12V24h6.116C23.403 
+        24 24 23.403 24 22.674V1.326C24 
+        .597 23.403 0 22.675 0z"/>
+    </svg>
+    <span class="text-sm">Facebook</span>
+  </a>
+
+  <!-- TikTok -->
+  <a href="https://www.tiktok.com/@glassindo.cnc.sam?_t=ZS-8z4u7veGW3u&_r=1" aria-label="TikTok" class="flex items-center gap-2 hover:scale-110 transition-transform duration-300">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" class="w-7 h-7">
+      <path fill="#000000" d="M24 4h6.2c.4 3 2.2 5.6 4.8 
+        7.2 2.4 1.4 5.2 1.8 7.8 1.4v6.2c-2.8 0-5.6-.8-8-2.2V32c0 
+        7.8-6.2 14-14 14s-14-6.2-14-14 6.2-14 
+        14-14c.6 0 1.2 0 1.8.2v6c-.6-.2-1.2-.2-1.8-.2-4.4 
+        0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8V4z"/>
+      <path fill="#25F4EE" d="M42.8 14.6v6.2c-4.2 0-8.2-1.4-11.4-3.8v4.4c3.2 
+        2.4 7.2 3.8 11.4 3.8V14.6z"/>
+      <path fill="#FE2C55" d="M18 30c0-4.4 3.6-8 8-8V14c-.6 
+        0-1.2-.2-1.8-.2-7.8 0-14 6.2-14 14s6.2 
+        14 14 14 14-6.2 14-14v-5.4c-2.2-1.4-4.8-2.4-7.4-2.6V30c0 
+        4.4-3.6 8-8 8s-8-3.6-8-8z"/>
+    </svg>
+    <span class="text-sm">TikTok</span>
+  </a>
+</div>
+
+
+
+
+      </div>
+    </div>
+
+    <!-- Kontak & Alamat -->
+    <div class="space-y-3 text-sm">
+      <h6 class="text-white font-bold">Kontak</h6>
+      <p><a href="mailto:info@sumberjaya.com" class="hover:underline text-yellow-400">info</a></p>
+      <p><a href="tel:+622153718020" class="hover:underline text-yellow-400">+62 89 8866 5198</a></p>
+      
+      <h6 class="text-white font-bold mt-4">Alamat</h6>
+      <p class="text-gray-400">
+        Jl. Wolter Mongisidi RT.21 No.48<br>
+        Dadi Mulya, Samarinda Ulu<br>
+        Kalimantan Timur 75123 – Indonesia
+      </p>
+    </div>
+
+    <!-- Maps -->
+    <div class="rounded-xl overflow-hidden shadow-lg">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d948.0673481153981!2d117.14401136954758!3d-0.4853090999693712!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df67f15e4e3e239%3A0xdff5affa2febaed5!2sPosko%20Rescue%20Senkom%20Mitra%20Polri!5e1!3m2!1sid!2sid!4v1756086658271!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        width="50%" height="50" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+
+  </div>
+
+  <div class="bg-gray-800 text-center py-4 text-sm text-gray-400 border-t border-gray-700">
+    <p>© 2024 CV Glassindo CNC | All Rights Reserved</p>
+  </div>
+</footer>
+
+
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      if (mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.remove('hidden');
+      } else {
+        mobileMenu.classList.add('hidden');
+      }
+    });
+
+    // Skills cards interaction (highlight active)
+    const skillsCards = document.querySelectorAll('.skills-card');
+    skillsCards.forEach(card => {
+      card.addEventListener('click', () => {
+        skillsCards.forEach(c => {
+          c.classList.remove('active');
+          c.setAttribute('aria-selected', 'false');
+        });
+        card.classList.add('active');
+        card.setAttribute('aria-selected', 'true');
+      });
+      // For accessibility: keyboard enter/space activates card
+      card.addEventListener('keydown', e => {
+        if(e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          card.click();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+
+```
